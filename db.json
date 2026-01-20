@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": "e271",
+      "name": "iPhone 12 ",
+      "price": "19000000",
+      "description": "Hàng real 100%"
+    },
+    {
+      "id": "5076",
+      "name": "iPhone 11",
+      "price": "15000000",
+      "description": "iPhone 11 mới 99%"
+    },
+    {
+      "id": "0cb9",
+      "name": "Samsung Note 9 ",
+      "price": "18000000",
+      "description": "Điện thoại của Samsung "
+    }
+  ]
+}
